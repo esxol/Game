@@ -11,9 +11,7 @@
 **Story:** Humanity died, Unit 6 goes to hell to continue his primary.
 
 **Concept:**
-Hevean is closed
-Hell is full
-humanity is dead
+Hevean is closed, Hell is full, humanity is dead
 
 **Inspiration:** Ultrakill | Doom
 
