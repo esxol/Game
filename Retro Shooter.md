@@ -6,7 +6,7 @@
 
 **Selling Point: Speed, Blood and Hell**
 
-**Character/s:** Unit 6 (Player), Unit 5, Unit 4, Unit 3, Unit 2, Unit 1, Hellspawns (Type varies).
+**Character/s:** Unit 6 (Player), Hellspawns (Type varies).
 
 **Story:** Humanity died, Unit 6 goes to hell to continue his primary.
 
