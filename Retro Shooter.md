@@ -6,11 +6,14 @@
 
 **Selling Point: Speed, Blood and Hell**
 
-**Character/s:** Unit 6 (Player/Mobility Unit), Unit 5 (Mobility Unit), Unit 4 (Armor Unit), Unit 3 (Heath Unit), Unit 2 (Counter Unit), Unit 1 (Battle Unit), Hellspawns (Type varies).
+**Character/s:** Unit 6 (Player), Unit 5, Unit 4, Unit 3, Unit 2, Unit 1, Hellspawns (Type varies).
 
 **Story:** Humanity died, Unit 6 goes to hell to continue his primary.
 
-**Concept:** He is one of 6 units built to combat against the spawns of hell. You go to hell to continue killing hell spawn after humanity dies out, even fighting the other units to steal their upgrades.
+**Concept:**
+Hevean is closed
+Hell is full
+humanity is dead
 
 **Inspiration:** Ultrakill | Doom
 
