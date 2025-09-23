@@ -4,6 +4,7 @@ As a New Player, I want to change the visual/audio settings, so that I can chang
 
 Acceptance Criteria 1: Game will have a Setting’s Menu  
 Acceptance Criteria 2: The user can change their settings.  
+
 (Display)  
 User Story 2  
 As a Casual, I want to see my progress and score, so that I can see how well I’ve done.
