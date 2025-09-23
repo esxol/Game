@@ -22,4 +22,4 @@ Hevean is closed, Hell is full, humanity is dead
 * **Abilities:** Dash, Double Jump, Grapple, Wall Jump  
 * **Look:** Thin red unit
 
-**Goal:** Enjoyable, Excitement, Frustration
+**Goal:** Enjoyable, Excitement
